@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Portfolios — Index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      background: #0e0e0e;
+      color: #ededed;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 980px; width: 100%; }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+    h1 em { font-style: italic; opacity: 0.7; }
+    p.lede {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: 18px;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 56px;
+      max-width: 60ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .card {
+      position: relative;
+      display: block;
+      padding: 32px 28px 28px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0));
+      transition: border-color .4s ease, transform .4s ease, background .4s ease;
+    }
+    .card:hover {
+      border-color: rgba(255,255,255,0.3);
+      transform: translateY(-3px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0));
+    }
+    .card .num {
+      font-size: 11px;
+      letter-spacing: 0.32em;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+    }
+    .card h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(28px, 3.6vw, 40px);
+      line-height: 1.1;
+      margin: 14px 0 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.55;
+      margin-bottom: 32px;
+    }
+    .card .open {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .card .open::after {
+      content: "→";
+      transition: transform .4s ease;
+    }
+    .card:hover .open::after { transform: translateX(6px); }
+
+    .meta {
+      margin-top: 56px;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      color: rgba(255,255,255,0.35);
+      text-transform: uppercase;
+    }
+    @media (max-width: 700px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Index · Two demos</p>
+    <h1>Two short studies in <em>tone</em>.</h1>
+    <p class="lede">
+      A pair of single-page portfolios — one editorial, one cinematic.
+      Both vanilla HTML, CSS and JavaScript. No frameworks, no build step.
+    </p>
+
+    <div class="grid">
+      <a class="card" href="fashion-portfolio/index.html">
+        <span class="num">01 — Fashion</span>
+        <h2>MAISON<br>portfolio</h2>
+        <p>Editorial monochrome with a tactile brush reveal — black-and-white
+           portrait painted into colour by the cursor.</p>
+        <span class="open">Open demo</span>
+      </a>
+
+      <a class="card" href="music-portfolio/index.html">
+        <span class="num">02 — Music</span>
+        <h2>SIVERT<br>HØYEM</h2>
+        <p>Slow, cinematic artist site. Fullscreen image, minimal UI, and a
+           splash reveal that blooms colour from the centre.</p>
+        <span class="open">Open demo</span>
+      </a>
+    </div>
+
+    <p class="meta">— Built as a static demo. Replace images in each <code>/images</code> folder.</p>
+  </div>
+</body>
+</html>
