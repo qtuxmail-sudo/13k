@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON / Fashion Portfolio</title>
+  <meta name="description" content="An editorial fashion portfolio — premium, minimal, monochrome with a tactile color reveal." />
+
+  <!-- Fonts: bold condensed display + clean sans body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;0,900;1,700&family=Inter:wght@300;400;500;600&family=Anton&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- =====================================================
+     1. HERO SECTION
+     - Dark rounded shell
+     - Oversized backdrop word: DESIGNER
+     - Centered portrait anchored to bottom
+     - B&W → Color brush reveal on hover
+===================================================== -->
+<section class="hero" id="home">
+  <div class="hero-shell">
+
+    <!-- Top navigation -->
+    <header class="nav">
+      <div class="nav-logo">
+        <span class="logo-mark">M</span>
+        <span class="logo-name">MAISON&nbsp;<em>—&nbsp;portfolio</em></span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">Who Dis?</a>
+        <a href="#creations">My Vibes</a>
+        <a href="#contact">Hit Me Up</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Book a session ↗</a>
+    </header>
+
+    <!-- Oversized background word -->
+    <h1 class="hero-bigword" aria-hidden="true">DESIGNER</h1>
+
+    <!-- Left supporting copy -->
+    <div class="hero-side hero-side-left">
+      <p class="eyebrow">FW · 2026 collection</p>
+      <p class="hero-lede">
+        A wardrobe study<br>
+        in silhouette,<br>
+        texture &amp; <em>tone</em>.
+      </p>
+    </div>
+
+    <!-- Right circular badge -->
+    <div class="hero-side hero-side-right">
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="stamp-svg">
+          <defs>
+            <path id="stampCircle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
+          </defs>
+          <text class="stamp-text">
+            <textPath href="#stampCircle">
+              STYLED TO PERFECTION • EST. 2018 • MAISON STUDIO •
+            </textPath>
+          </text>
+        </svg>
+        <span class="stamp-core">★</span>
+      </div>
+      <p class="hero-subtitle">Styled to perfection.</p>
+    </div>
+
+    <!-- Hero portrait with brush reveal -->
+    <div class="hero-image" id="heroImage">
+      <!-- bottom layer: grayscale -->
+      <img src="images/hero-bw.jpg" alt="Fashion portrait, monochrome" class="hero-bw" draggable="false" />
+      <!-- top layer: color, masked by cursor -->
+      <img src="images/hero-color.jpg" alt="" aria-hidden="true" class="hero-color" draggable="false" />
+    </div>
+
+    <!-- Bottom hero meta strip -->
+    <div class="hero-meta">
+      <span>① Couture &nbsp;·&nbsp; ② Editorial &nbsp;·&nbsp; ③ Direction</span>
+      <span class="hero-meta-divider"></span>
+      <span>Scroll to explore ↓</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     2. ABOUT ME SECTION — light, editorial
+===================================================== -->
+<section class="about" id="about">
+  <div class="about-top">
+    <h3 class="section-eyebrow">— About Me</h3>
+    <p class="about-lede">
+      I sculpt clothing into language. Every silhouette is a sentence,
+      every fabric a vowel. I work with houses and independent talent
+      to translate identity into wearable editorial.
+    </p>
+  </div>
+
+  <h2 class="display-headline reveal">
+    THE GIFTED HANDS<br>
+    THAT <em>SHAPE</em> FASHION
+  </h2>
+
+  <!-- Staggered card grid -->
+  <div class="about-grid">
+    <figure class="about-card c1 reveal">
+      <img src="images/about-1.jpg" alt="Editorial look 01" />
+      <figcaption><span>01</span> Atelier sketches</figcaption>
+    </figure>
+    <figure class="about-card c2 reveal">
+      <img src="images/about-2.jpg" alt="Editorial look 02" />
+      <figcaption><span>02</span> Studio fitting</figcaption>
+    </figure>
+    <figure class="about-card c3 reveal">
+      <img src="images/about-3.jpg" alt="Editorial look 03" />
+      <figcaption><span>03</span> Runway direction</figcaption>
+    </figure>
+    <figure class="about-card c4 reveal">
+      <img src="images/about-4.jpg" alt="Editorial look 04" />
+      <figcaption><span>04</span> Campaign capture</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     3. SKILLS & EXPERTISE — dark, decorative
+===================================================== -->
+<section class="skills">
+  <div class="skills-head">
+    <h3 class="section-eyebrow light">— Skills &amp; Expertise</h3>
+    <p class="skills-tag">A quiet, exact craft.</p>
+  </div>
+
+  <!-- Decorative blob trail -->
+  <div class="blob-trail" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+    <span class="blob b5"></span>
+  </div>
+
+  <div class="skills-row reveal">
+    <div class="skill-percent">60<sup>%</sup></div>
+    <div class="skill-meta">
+      <h3 class="skill-title">STYLING &amp; LOOKBUILDING</h3>
+      <p class="skill-sub">
+        From mood to mannequin — proportion, palette and presence
+        for editorials, lookbooks and brand campaigns.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     4. CREATIONS / GALLERY SLIDER
+===================================================== -->
+<section class="creations" id="creations">
+  <div class="creations-head">
+    <p class="section-eyebrow">— Selected work</p>
+    <h2 class="display-headline reveal">OUR <em>CREATIONS</em></h2>
+    <p class="creations-sub">A short cut from the archive — slide through.</p>
+  </div>
+
+  <div class="slider" id="slider">
+    <div class="slider-track" id="sliderTrack">
+      <article class="slide">
+        <img src="images/creation-1.jpg" alt="Creation 01" />
+        <div class="slide-meta"><span>01 / Couture</span><h4>Veil &amp; Velvet</h4></div>
+      </article>
+      <article class="slide">
+        <img src="images/creation-2.jpg" alt="Creation 02" />
+        <div class="slide-meta"><span>02 / Editorial</span><h4>Soft Architecture</h4></div>
+      </article>
+      <article class="slide">
+        <img src="images/creation-3.jpg" alt="Creation 03" />
+        <div class="slide-meta"><span>03 / Campaign</span><h4>Quiet Bloom</h4></div>
+      </article>
+      <article class="slide">
+        <img src="images/creation-4.jpg" alt="Creation 04" />
+        <div class="slide-meta"><span>04 / Direction</span><h4>Paper Roses</h4></div>
+      </article>
+      <article class="slide">
+        <img src="images/creation-1.jpg" alt="Creation 05" />
+        <div class="slide-meta"><span>05 / Studio</span><h4>Cream Hours</h4></div>
+      </article>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn" id="slidePrev" aria-label="Previous">←</button>
+      <button class="slider-btn" id="slideNext" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     5. CIRCULAR TEXT STATEMENT
+===================================================== -->
+<section class="statement">
+  <div class="statement-circle">
+    <!-- Curved text wrapping the portrait -->
+    <svg viewBox="0 0 600 600" class="circle-text-svg" aria-hidden="true">
+      <defs>
+        <path id="bigCircle"
+          d="M300,300 m-260,0 a260,260 0 1,1 520,0 a260,260 0 1,1 -520,0" />
+      </defs>
+      <text class="circle-text">
+        <textPath href="#bigCircle">
+          WHERE ELEGANCE AND FASHION BECOMES ART · WHERE ELEGANCE AND FASHION BECOMES ART ·
+        </textPath>
+      </text>
+    </svg>
+
+    <div class="statement-portrait">
+      <img src="images/circle-portrait.jpg" alt="Editorial centerpiece" />
+      <!-- single accent flower keeps a drop of color in a monochrome scene -->
+      <span class="accent-flower" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     6. TESTIMONIALS — petal cards
+===================================================== -->
+<section class="testimonials">
+  <h2 class="display-headline center reveal">TESTIMONIALS</h2>
+
+  <div class="petals">
+    <article class="petal p1 reveal">
+      <div class="stars">★★★★★</div>
+      <p>“She doesn't just style — she edits emotion. Every shoot
+      with Maison reads like a chapter of a novel.”</p>
+      <h5>— Iris Lehmann · Editor, FOLD Magazine</h5>
+    </article>
+
+    <article class="petal p2 pink reveal">
+      <div class="stars">★★★★★</div>
+      <p>“Quiet, precise, and absolutely fearless with proportion.
+      Our campaign finally felt like us.”</p>
+      <h5>— Noor Adeyemi · Creative Director</h5>
+    </article>
+
+    <article class="petal p3 reveal">
+      <div class="stars">★★★★☆</div>
+      <p>“The kind of taste you can't buy. Working with her changed
+      the way our brand sees itself.”</p>
+      <h5>— Theo Marchetti · Founder, ATRIO</h5>
+    </article>
+
+    <article class="petal p4 pink reveal">
+      <div class="stars">★★★★★</div>
+      <p>“A poet with a steamer. Absolute calm in chaos.”</p>
+      <h5>— Lila Renaud · Photographer</h5>
+    </article>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     7. FOOTER — closing fashion poster
+===================================================== -->
+<footer class="footer" id="contact">
+  <div class="footer-shell">
+
+    <h2 class="footer-bigword" aria-hidden="true">DESIGNER</h2>
+
+    <div class="footer-top">
+      <h3 class="footer-line">THANK YOU</h3>
+      <h3 class="footer-line right">FOR VIEWING</h3>
+    </div>
+
+    <div class="footer-portrait">
+      <img src="images/footer-portrait.jpg" alt="Closing portrait" />
+    </div>
+
+    <div class="footer-bottom">
+      <ul class="footer-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#creations">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <ul class="footer-social">
+        <li><a href="#" aria-label="Instagram">IG</a></li>
+        <li><a href="#" aria-label="Pinterest">PN</a></li>
+        <li><a href="#" aria-label="Behance">BE</a></li>
+        <li><a href="#" aria-label="Email">@</a></li>
+      </ul>
+    </div>
+
+    <p class="footer-fine">© 2026 Maison Studio — All looks reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
